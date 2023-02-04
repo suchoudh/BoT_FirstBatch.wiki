@@ -14,9 +14,11 @@ Some issues are created that need to be resolved by next week.
 1. Lab Setup (for emulating cloud and hands on practice) Request people to bring their own laptop.
  
 [GoogleCloud]
+-------------
+
 
 [Day 2]
-
+=======
 [Day 3]
 
 [Day 4]
